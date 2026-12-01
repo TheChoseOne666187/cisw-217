@@ -1,0 +1,7 @@
+Database Final Project Write Up
+MAC
+	I initially didn’t have any problems with things until we did the .csv imports and then I had to refigure out my order for my tables to run correctly. 
+	Also, I was kind of struggling with the ERD, I still am not sure if it’s correct.
+	 Overall, I would say I had fun with this project and this class. Some stuff I didn’t quite pickup, but I did learn some things.
+    I picked Known Exploitable Vulnerabilities 2026 because it seems relevant for the time.
+	
